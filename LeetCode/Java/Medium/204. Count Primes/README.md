@@ -8,8 +8,8 @@
 Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 112 ms
+- **Memory:** 50.7 MB
 
 ---
 
