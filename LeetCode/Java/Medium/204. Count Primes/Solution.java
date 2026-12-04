@@ -8,7 +8,7 @@ class Solution {
         Arrays.fill(num,true);
         for(int i=2;i<=Math.sqrt(n);i++){
             if(num[i]==true){
-                for(int j=i*i;j<=n;j=j+i){
+                for(int j=i*i;j<n;j=j+i){
                     num[j]=false;
                 }
             }
