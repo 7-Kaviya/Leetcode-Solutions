@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 21 / 238 (8.8%)
+- **Completed:** 22 / 238 (9.2%)
 
 ---
 
@@ -233,7 +233,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Valid Anagram](./C/Easy/242. Valid Anagram/)
 - [ ] Group Anagrams
 - [ ] First Unique Character
-- [ ] Longest Palindrome
+- [x] [Longest Palindrome](./Java/Easy/409. Longest Palindrome/)
 - [ ] Sort Characters by Frequency
 - [ ] Isomorphic Strings
 - [ ] Reconstruct Original Digits from English

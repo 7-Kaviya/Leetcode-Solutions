@@ -1,6 +1,6 @@
 # 📝 409. Longest Palindrome (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-palindrome)
+🔗 [Problem Link](https://leetcode.com/problems/longest-palindrome/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Hash Table, String, Greedy
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 10 ms
+- **Memory:** 42.5 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given a string  `s`  which consists of lowercase or uppercase letters, return th
 
 Letters are  **case sensitive** , for example,  `"Aa"`  is not considered a palindrome.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "abccccdd"
