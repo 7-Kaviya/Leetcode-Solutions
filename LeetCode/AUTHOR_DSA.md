@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 238 (9.2%)
+- **Completed:** 23 / 238 (9.7%)
 
 ---
 
@@ -173,7 +173,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] First Occurrence in a String
 - [ ] Shuffle String
 - [ ] Merge Strings Alternately
-- [ ] Fizz Buzz
+- [x] [Fizz Buzz](./Java/Easy/Fizz Buzz/)
 - [ ] Number of Strings That Appear as Substrings in Word
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
