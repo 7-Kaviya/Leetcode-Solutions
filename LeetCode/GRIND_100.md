@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 100 (11.0%)
+- **Completed:** 12 / 100 (12.0%)
 
 ---
 
@@ -46,7 +46,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Palindrome Linked List
 - [x] [Linked List Cycle](./C/Easy/141. Linked List Cycle/)
 - [ ] Linked List Cycle II
-- [ ] Merge Two Sorted Lists
+- [x] [Merge Two Sorted Lists](./Java/Easy/21. Merge Two Sorted Lists/)
 - [ ] Remove Nth Node From End of List
 - [x] [Intersection of Two Linked Lists](./C/Easy/160. Intersection of Two Linked Lists/)
 - [x] [Add Two Numbers](./Java/Medium/2. Add Two Numbers/)
