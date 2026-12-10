@@ -99,7 +99,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Sort Colors
 - [ ] Sort Array by Parity
 - [ ] Squares of a Sorted Array
-- [x] [Third Maximum Number](./Java/Easy/Third Maximum Number/)
+- [x] [Third Maximum Number](./Java/Easy/414. Third Maximum Number/)
 - [ ] Maximum Product of Three Numbers
 - [ ] Largest Number At Least Twice of Others
 - [ ] Smallest Range I
