@@ -1,6 +1,6 @@
 # 📝 Number of Segments in a String (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/number-of-segments-in-a-string)
+🔗 [Problem Link](https://leetcode.com/problems/number-of-segments-in-a-string/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
