@@ -51,7 +51,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Fibonacci Number
 - [ ] N-th Tribonacci Number
 - [ ] Clumsy Factorial
-- [x] [Arranging Coins](./Java/Easy/Arranging Coins/)
+- [x] [Arranging Coins](./Java/Easy/441. Arranging Coins/)
 
 ### 📂 MODULE  2.8: GREEDY, SIMULATION & OPTIMI
 - [ ] Broken Calculator
