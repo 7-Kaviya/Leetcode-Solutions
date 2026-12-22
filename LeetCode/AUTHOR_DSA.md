@@ -184,7 +184,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Words in a String III
 - [ ] Sorting the Sentence
 - [ ] Faulty Keyboard
-- [x] [License Key Formatting](./Java/Easy/License Key Formatting/)
+- [x] [License Key Formatting](./Java/Easy/482. License Key Formatting/)
 - [ ] Keyboard Row
 - [ ] Delete Columns to Make Sorted
 - [ ] Reverse String II
