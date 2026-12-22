@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 36 / 238 (15.1%)
+- **Completed:** 37 / 238 (15.5%)
 
 ---
 
@@ -184,7 +184,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Words in a String III
 - [ ] Sorting the Sentence
 - [ ] Faulty Keyboard
-- [ ] License Key Formatting
+- [x] [License Key Formatting](./Java/Easy/License Key Formatting/)
 - [ ] Keyboard Row
 - [ ] Delete Columns to Make Sorted
 - [ ] Reverse String II
