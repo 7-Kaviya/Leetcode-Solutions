@@ -29,7 +29,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Sliding Window
 - [ ] Best Time to Buy and Sell Stock
-- [x] [Longest Substring Without Repeating Characters](./Java/Medium/Longest Substring Without Repeating Characters/)
+- [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [ ] Longest Repeating Character Replacement
 - [ ] Permutation in String
 - [ ] Minimum Window Substring
