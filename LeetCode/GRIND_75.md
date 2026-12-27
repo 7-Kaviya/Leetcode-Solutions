@@ -80,7 +80,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Group Anagrams
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Valid Palindrome
-- [x] [Longest Palindromic Substring](./Java/Medium/Longest Palindromic Substring/)
+- [x] [Longest Palindromic Substring](./Java/Medium/5. Longest Palindromic Substring/)
 - [ ] Palindromic Substrings
 - [ ] Encode and Decode Strings
 
