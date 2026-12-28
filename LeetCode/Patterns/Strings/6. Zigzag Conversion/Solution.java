@@ -1,32 +1,32 @@
 class Solution {
     public String convert(String s, int numRows) {
-       if (numRows == 1 || numRows >= s.length()) {
+        if (numRows == 1 || s.length() <= numRows) {
             return s;
         }
 
-        int idx = 0, d = 1;
-        List<Character>[] rows = new ArrayList[numRows];
+        StringBuilder[] rows = new StringBuilder[numRows];
         for (int i = 0; i < numRows; i++) {
-            rows[i] = new ArrayList<>();
+            rows[i] = new StringBuilder();
         }
 
-        for (char c : s.toCharArray()) {
-            rows[idx].add(c);
-            if (idx == 0) {
-                d = 1;
-            } else if (idx == numRows - 1) {
-                d = -1;
+        int currentRow = 0;
+        int step = 1;
+
+        for (int i = 0; i < s.length(); i++) {
+            rows[currentRow].append(s.charAt(i));
+            if (currentRow == 0) {
+                step = 1;
+            } else if (currentRow == numRows - 1) {
+                step = -1;
             }
-            idx += d;
+            currentRow += step;
         }
 
-        StringBuilder result = new StringBuilder();
-        for (List<Character> row : rows) {
-            for (char c : row) {
-                result.append(c);
-            }
+        StringBuilder result = new StringBuilder(s.length());
+        for (StringBuilder row : rows) {
+            result.append(row);
         }
 
-        return result.toString();        
+        return result.toString();
     }
 }
